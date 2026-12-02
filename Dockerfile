@@ -3,7 +3,7 @@
 # ==============================================================================
 
 # renovate: datasource=docker depName=ghcr.io/gethomepage/homepage
-ARG HOMEPAGE_VERSION="v2.6.0"
+ARG HOMEPAGE_VERSION="v2.9.1"
 
 FROM ghcr.io/gethomepage/homepage:${HOMEPAGE_VERSION}
 
